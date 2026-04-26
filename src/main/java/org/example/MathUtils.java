@@ -7,7 +7,7 @@ public class MathUtils {
 
     private static final Logger logger = LoggerFactory.getLogger(MathUtils.class);
 
-    public int add(int a, int b) {
+    public int      add(     int a, int b) {
         logger.info("Cộng {} va {}", a, b);
         return a + b;
     }
